@@ -1,0 +1,10 @@
+api.openweathermap.org/data/2.5/weather?q=Nairobi&appid=525445d534554f7c6a33003bfa8ef840
+
+
+525445d534554f7c6a33003bfa8ef840
+
+
+{
+  "cod": 401,
+  "message": "Invalid API key. Please see https://openweathermap.org/faq#error401 for more info."
+}
